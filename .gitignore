@@ -1,0 +1,7 @@
+build
+.vscode
+.cache
+data/synthetic_small.csv
+data/synthetic_large.csv
+data/tiny.csv
+
